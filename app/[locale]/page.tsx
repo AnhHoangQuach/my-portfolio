@@ -39,7 +39,7 @@ const LANDMARK_KEYS: Record<LandmarkId, string> = {
 }
 
 /**
- * The homepage is the 3D world, Da Nang DevQuest. Strings are resolved here
+ * The homepage is the 3D world. Strings are resolved here
  * and handed to the client as props; panel bodies are Server Components.
  */
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
@@ -76,7 +76,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       journey: t('hud.journey'),
       switchLocale: t('hud.switchLocale'),
       timeOfDay: t('hud.timeOfDay'),
-      daNang: t('hud.daNang'),
+      vietNam: t('hud.vietNam'),
       day: t('hud.day'),
       night: t('hud.night'),
       localeLabel: t('hud.localeLabel'),

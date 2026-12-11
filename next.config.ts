@@ -4,7 +4,7 @@ import createNextIntlPlugin from 'next-intl/plugin'
 /** Retired URLs, per locale prefix ('' = default English, '/ja'). */
 function retired(prefix: string) {
   const home = prefix || '/'
-  // Case studies now live on the My Khe beach landmark (Projects).
+  // Case studies now live on the beach landmark (Projects).
   // `/ja?at=…`, not `/ja/?at=…`: a trailing slash would cost an extra redirect hop.
   const projects = prefix ? `${prefix}?at=projects` : '/?at=projects'
   return [

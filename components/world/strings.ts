@@ -19,7 +19,7 @@ export interface WorldStrings {
     switchLocale: string
     /** Time-of-day control. */
     timeOfDay: string
-    daNang: string
+    vietNam: string
     day: string
     night: string
     localeLabel: string

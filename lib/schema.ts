@@ -15,7 +15,7 @@ export const SCHEMA_ID = {
 
 /**
  * Everything Google needs to resolve
- * "Quach Hoang Anh" = "Hayes" = Senior Software Engineer into one entity.
+ * "Quach Hoang Anh" = "Hayes" = Senior Full-Stack & AI Engineer into one entity.
  * `alternateName` is what ties the personal brand to the legal name; `sameAs`
  * is what corroborates it against GitHub and LinkedIn.
  */
@@ -35,37 +35,40 @@ export function personSchema(): WithContext<Person> {
     email: `mailto:${profile.email}`,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Da Nang',
       addressCountry: 'VN',
     },
-    nationality: { '@type': 'Country', name: 'Vietnam' },
+    nationality: { '@type': 'Country', name: 'Viet Nam' },
     sameAs: sameAsProfiles,
     knowsAbout: [
       'Software Engineering',
-      'Software Architecture',
       'System Design',
-      'Next.js',
-      'React',
-      'TypeScript',
-      'JavaScript',
-      'Node.js',
-      'NestJS',
-      'Go',
       'Backend Development',
-      'REST API Design',
-      'GraphQL',
+      'Full-Stack Development',
+      'AI Engineering',
+      'Large Language Models',
+      'Retrieval-Augmented Generation',
+      'AI Agents',
+      'LangChain',
+      'LangGraph',
+      'Hybrid Search',
+      'TypeScript',
+      'Python',
+      'Go',
+      'NestJS',
+      'FastAPI',
+      'React',
+      'Next.js',
       'Microservices',
       'Distributed Systems',
       'Event-Driven Architecture',
       'Apache Kafka',
       'PostgreSQL',
       'Redis',
-      'MongoDB',
+      'Elasticsearch',
       'Docker',
       'Kubernetes',
       'AWS',
       'CI/CD',
-      'DevOps',
       'Performance Optimization',
     ],
     knowsLanguage: [
@@ -80,9 +83,9 @@ export function personSchema(): WithContext<Person> {
     },
     hasOccupation: {
       '@type': 'Occupation',
-      name: 'Senior Software Engineer',
+      name: profile.role,
       occupationalCategory: '15-1252.00',
-      skills: 'Next.js, React, TypeScript, Node.js, NestJS, Go, Kafka, PostgreSQL, Kubernetes, AWS',
+      skills: 'RAG, LLM integration, LangChain, LangGraph, NestJS, FastAPI, TypeScript, Python, Kafka, PostgreSQL, Kubernetes, AWS',
     },
   }
 }

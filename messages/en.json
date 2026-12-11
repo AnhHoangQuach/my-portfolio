@@ -1,33 +1,32 @@
 {
   "seo": {
-    "siteTitle": "Quach Hoang Anh (Hayes) — Senior Software Engineer",
-    "siteDescription": "Senior Software Engineer specializing in Next.js, React, TypeScript, Node.js and Go. I design backend services, event-driven architecture and scalable systems — five years shipping cash-handling telemetry, airline ticketing and real-time marketplaces.",
-    "homeTitle": "Quach Hoang Anh (Hayes) — Senior Software Engineer"
+    "siteTitle": "Quach Hoang Anh (Hayes) — Senior Full-Stack & AI Engineer",
+    "siteDescription": "Senior Full-Stack & AI Engineer with five years building scalable backends, distributed systems and AI-powered products — RAG, LLM agents, NestJS, FastAPI, Kafka, PostgreSQL and Kubernetes.",
+    "homeTitle": "Quach Hoang Anh (Hayes) — Senior Full-Stack & AI Engineer"
   },
   "hero": {
-    "eyebrow": "Quach Hoang Anh (Hayes) · Senior Software Engineer",
+    "eyebrow": "Quach Hoang Anh (Hayes) · Senior Full-Stack & AI Engineer",
     "headline": "Building software that survives scale."
   },
   "about": {
     "eyebrow": "About",
-    "title": "I build the boring parts well.",
-    "paragraphOne": "Five years across product and outsourcing teams, taking features from schema design through to the deploy pipeline that ships them. Most of my recent work is backend and platform: NestJS and Go services with real boundaries, PostgreSQL modelling and query tuning, Kafka and MQTT ingestion, Redis as a distributed cache, Kubernetes with Argo CD for delivery.",
-    "paragraphTwo": "I've led a sub-team at a banking-hardware product company, led delivery at a blockchain consultancy, and mentored interns and freshers into shipping engineers. The habit I keep returning to: measure before optimising, then keep the fix small enough to be reviewed honestly. High-availability work, pentest remediation and scheduled dependency upgrades belong to the same instinct — the system has to still be standing next quarter.",
-    "factYears": "Shipping production web systems",
-    "factCompanies": "Companies, product and outsourcing",
+    "title": "Backend depth, AI on top.",
+    "paragraphOne": "Full-stack engineer with five years of experience building scalable applications, distributed systems and AI-powered products. Most of my work is backend: NestJS and FastAPI services, PostgreSQL tuning, Kafka and MQTT ingestion, Redis caching, and delivery on Kubernetes with Argo CD. On the AI side I build RAG pipelines with hybrid retrieval and reranking, stateful LangGraph agents with MCP tool calling, and LLM workflows that automate real business processes.",
+    "paragraphTwo": "I measure before I optimize: cutting a 10-second endpoint to 2–3 seconds, raising RAG answer accuracy from 65% to 90%, load-testing 10,000 simulated IoT devices before release. I have led a five-member engineering team through technical design, sprint estimation and code review, and mentored junior engineers along the way.",
+    "factYears": "Years building production systems",
+    "factCompanies": "Companies, outsourcing and consulting",
     "factLeadValue": "Lead",
-    "factLead": "Sub-team lead, reviews, mentoring",
-    "factScrum": "Scrum, HUST software engineering"
+    "factLead": "Led a five-member team, reviews, mentoring"
   },
   "contact": {
     "eyebrow": "Contact",
     "title": "Let's build something worth scaling.",
-    "description": "Open to senior backend, platform and full-stack roles. Fastest way to reach me is email — I answer within a day."
+    "description": "Open to senior backend, full-stack and AI engineering roles. The fastest way to reach me is email — I answer within a day."
   },
   "world": {
     "kicker": "Portfolio",
     "initials": "HA",
-    "location": "Da Nang, Vietnam",
+    "location": "Viet Nam",
     "loading": {
       "title": "Loading the portfolio",
       "stage0": "Loading my portfolio…",
@@ -36,11 +35,11 @@
       "stage3": "Sharpening the skills…",
       "stage4": "Almost ready…",
       "enter": "Enter the city",
-      "enterNote": "Loads the interactive 3D map of Da Nang"
+      "enterNote": "Loads the interactive 3D city map"
     },
     "intro": {
       "title": "Welcome to My Portfolio",
-      "subtitle": "Software Engineer • Building Things That Matter",
+      "subtitle": "Backend • Full-Stack • AI Engineering",
       "explore": "Explore My Journey",
       "skip": "Skip Intro"
     },
@@ -53,7 +52,7 @@
       "switchLocale": "switch to 日本語",
       "localeLabel": "EN",
       "timeOfDay": "Time of day",
-      "daNang": "Da Nang",
+      "vietNam": "Viet Nam",
       "day": "Day",
       "night": "Night"
     },
@@ -75,7 +74,7 @@
     },
     "fireShow": {
       "live": "Live: Dragon Bridge fire show",
-      "schedule": "Sat & Sun 21:00, Da Nang time"
+      "schedule": "Sat & Sun 21:00, Viet Nam time (UTC+7)"
     },
     "panel": {
       "back": "Back to World",
@@ -92,25 +91,25 @@
       "dragonBridge": {
         "name": "Dragon Bridge",
         "section": "Home",
-        "blurb": "Where the journey starts — the golden dragon over the Han River."
+        "blurb": "Where the journey starts — the golden dragon over the river."
       },
       "cityCenter": {
         "name": "City Center",
         "section": "About Me",
-        "blurb": "Hai Chau's riverside skyline — who I am and how I work."
+        "blurb": "The riverside skyline — who I am and how I work."
       },
       "sonTra": {
-        "name": "Son Tra Peninsula",
+        "name": "Forest Peninsula",
         "section": "Skills",
         "blurb": "Forested hills above the bay — the tools I reach for."
       },
       "myKhe": {
-        "name": "My Khe Beach",
+        "name": "The Beach",
         "section": "Projects",
-        "blurb": "Six kilometres of sand — the systems I've shipped."
+        "blurb": "A long stretch of sand — the systems I've shipped."
       },
       "marbleMountains": {
-        "name": "Marble Mountains",
+        "name": "Limestone Peaks",
         "section": "Experience",
         "blurb": "Five limestone peaks — the teams and years behind the work."
       },
@@ -123,9 +122,9 @@
     "panels": {
       "home": {
         "greeting": "Xin chào — I'm Hoang Anh, a.k.a. Hayes.",
-        "intro": "A senior software engineer from Da Nang. Backend and platform work in NestJS and Go, typed React on the front, and a habit of caring about what happens after launch.",
+        "intro": "A senior full-stack and AI engineer from Viet Nam. Backend systems in NestJS and FastAPI, RAG and agent workflows on top, typed React on the front — and a habit of measuring what happens after launch.",
         "dragonTitle": "About this bridge",
-        "dragonBody": "Da Nang's Dragon Bridge breathes fire and water on weekend nights. Here it does it on demand.",
+        "dragonBody": "The bridge that inspired this one breathes fire and water on weekend nights. Here it does it on demand.",
         "fire": "Breathe fire",
         "resume": "Résumé"
       },
@@ -140,14 +139,16 @@
         "intro": "Six areas, each rooted in production work rather than tutorials."
       },
       "projects": {
-        "intro": "Selected production systems — the problem, the shape of the fix, and what it changed."
+        "intro": "Selected work, AI engineering first — the problem, the shape of the fix, and the numbers it moved.",
+        "live": "Live site",
+        "source": "Source"
       },
       "experience": {
-        "intro": "Product and outsourcing teams across Vietnam, Japan and Korea."
+        "intro": "Five years with teams delivering for Japanese and Korean clients, and a blockchain consultancy."
       },
       "contact": {
         "resume": "Download résumé",
-        "note": "Based in Da Nang (UTC+7), happy to work across time zones."
+        "note": "Based in Viet Nam (UTC+7), happy to work across time zones."
       }
     }
   }

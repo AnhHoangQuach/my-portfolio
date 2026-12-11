@@ -102,7 +102,7 @@ function TimeToggle({ strings }: { strings: WorldStrings }) {
       ? strings.hud.day
       : mode === 'night'
         ? strings.hud.night
-        : `${strings.hud.daNang} ${override === null ? now : formatHour(override)}`
+        : `${strings.hud.vietNam} ${override === null ? now : formatHour(override)}`
   const Icon = mode === 'day' ? Sun : mode === 'night' ? Moon : Clock
 
   const cycle = () => {

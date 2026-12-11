@@ -3,6 +3,8 @@ export const siteConfig = {
   /** Personal brand / English name. Paired with `name` everywhere Google needs
    *  to learn that the two refer to the same person. */
   alternateName: 'Hayes',
+  /** Job title used in titles, the manifest and Schema.org. */
+  jobTitle: 'Senior Full-Stack & AI Engineer',
   domain: 'hayes.io.vn',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://hayes.io.vn',
   ogImage: '/og-image.png',
@@ -12,7 +14,7 @@ export const siteConfig = {
    * `messages/*.json` so it can be translated; keep the two in step.
    */
   description:
-    'Senior Software Engineer specializing in Next.js, React, TypeScript, Node.js and Go. Backend services, event-driven architecture and scalable systems — five years shipping cash-handling telemetry, airline ticketing and real-time marketplaces.',
+    'Senior Full-Stack & AI Engineer with five years building scalable backends, distributed systems and AI-powered products — RAG, LLM agents, NestJS, FastAPI, Kafka, PostgreSQL and Kubernetes.',
   links: {
     github: 'https://github.com/AnhHoangQuach',
     linkedin: 'https://linkedin.com/in/quach-hoang-anh/',

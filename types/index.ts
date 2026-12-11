@@ -70,8 +70,8 @@ export interface Project {
 export interface ExpertiseArea {
   /** Two-digit index, e.g. "01". */
   n: string
-  /** Key into the icon map in components/sections/expertise.tsx. */
-  icon: 'backend' | 'frontend' | 'data' | 'cloud' | 'architecture' | 'testing'
+  /** Icon key for the area (not rendered by the world panels today). */
+  icon: 'ai' | 'backend' | 'frontend' | 'data' | 'cloud' | 'architecture' | 'testing'
   title: string
   note: string
   items: string[]

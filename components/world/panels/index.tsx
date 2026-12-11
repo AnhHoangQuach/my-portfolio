@@ -137,6 +137,23 @@ function ProjectsPanel() {
                 </span>
               ))}
             </div>
+            {(p.liveUrl || p.githubUrl) && (
+              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium">
+                {p.liveUrl && (
+                  <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline-offset-2 hover:underline">
+                    {t('live')}
+                    <ArrowUpRight className="size-3.5" aria-hidden />
+                  </a>
+                )}
+                {p.githubUrl && (
+                  <a href={p.githubUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline-offset-2 hover:underline">
+                    <GithubIcon className="size-3.5" />
+                    {t('source')}
+                    <ArrowUpRight className="size-3.5" aria-hidden />
+                  </a>
+                )}
+              </div>
+            )}
           </li>
         ))}
       </ul>

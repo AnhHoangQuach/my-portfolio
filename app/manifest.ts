@@ -4,7 +4,7 @@ import { siteConfig } from '@/lib/site-config'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${siteConfig.name} (${siteConfig.alternateName}) — Senior Software Engineer`,
+    name: `${siteConfig.name} (${siteConfig.alternateName}) — ${siteConfig.jobTitle}`,
     // Install prompts truncate around 12 characters; the domain was never
     // going to survive, and Lighthouse flags a `short_name` that long.
     short_name: siteConfig.alternateName,

@@ -112,7 +112,7 @@ export function buildPageMetadata({
       type: type === 'profile' ? 'profile' : type,
       locale: ogLocale(locale),
       url,
-      siteName: `${siteConfig.name} (${siteConfig.alternateName}) — Senior Software Engineer`,
+      siteName: `${siteConfig.name} (${siteConfig.alternateName}) — ${siteConfig.jobTitle}`,
       title: resolvedTitle,
       description,
       ...images,

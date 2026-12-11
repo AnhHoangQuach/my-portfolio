@@ -1,20 +1,21 @@
+import { siteConfig } from '@/lib/site-config'
 import { Profile } from '@/types'
 
 export const profile: Profile = {
   name: 'Quach Hoang Anh',
   firstName: 'Hoang Anh',
   lastName: 'Quach',
-  role: 'Senior Software Engineer',
+  role: siteConfig.jobTitle,
   headline: 'Building software that survives scale.',
-  tagline: 'Senior Software Engineer · Da Nang, Vietnam',
-  bio: 'Five years owning production systems end to end — cash-handling telemetry for banking hardware, airline ticketing at national scale, real-time auction and Web3 marketplaces. NestJS, Go and React on the way in; Kafka, PostgreSQL, Redis and Kubernetes underneath. I care most about what happens after launch: latency budgets, failure modes, and the code the next engineer has to change.',
+  tagline: `${siteConfig.jobTitle} · Viet Nam`,
+  bio: 'Full-stack engineer with five years of experience building scalable applications, distributed systems and AI-powered products. Experienced in RAG, LLM integration, AI agents, workflow automation and cloud-native architecture, with a strong background in system design, performance optimization and technical leadership.',
   email: 'hoanganh36.work@gmail.com',
-  location: 'Da Nang, Vietnam',
+  location: 'Viet Nam',
   resumeUrl: '/resume.pdf',
   yearsOfExperience: 5,
-  companyCount: 6,
+  companyCount: 5,
   certificationCount: 3,
-  languageProficiency: 'N3 / B2',
-  education: 'HUST, Software Engineering',
-  credentials: 'Professional Scrum Master I · JLPT N3',
+  languageProficiency: 'JLPT N3 · TOEIC 700',
+  education: 'HUST — Software Engineering (2018–2023)',
+  credentials: 'Professional Scrum Master I (PSM I)',
 }
