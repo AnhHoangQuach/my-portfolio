@@ -15,7 +15,7 @@ export const SCHEMA_ID = {
 
 /**
  * Everything Google needs to resolve
- * "Quach Hoang Anh" = "Hayes" = Senior Full-Stack & AI Engineer into one entity.
+ * "Quach Hoang Anh" = "Hayes" = AI Full-Stack Engineer into one entity.
  * `alternateName` is what ties the personal brand to the legal name; `sameAs`
  * is what corroborates it against GitHub and LinkedIn.
  */

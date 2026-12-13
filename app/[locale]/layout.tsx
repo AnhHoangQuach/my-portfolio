@@ -50,7 +50,7 @@ export async function generateMetadata({
       'Quach Hoang Anh',
       'Hayes',
       'Hayes Software Engineer',
-      'Senior Full-Stack Engineer',
+      'AI Full-Stack Engineer',
       'Senior Backend Engineer',
       'AI Engineer',
       'RAG LLM Engineer',

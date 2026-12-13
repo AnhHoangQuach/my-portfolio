@@ -137,6 +137,11 @@ function ProjectsPanel() {
                 </span>
               ))}
             </div>
+            <div className="mt-2 flex flex-wrap gap-1">
+              {p.techStack.map((s) => (
+                <Chip key={s}>{s}</Chip>
+              ))}
+            </div>
             {(p.liveUrl || p.githubUrl) && (
               <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium">
                 {p.liveUrl && (
@@ -178,16 +183,30 @@ function ExperiencePanel() {
             <h3 className="font-heading font-bold">{e.company}</h3>
             <p className="text-xs font-medium">{e.role}</p>
             <p className="mt-1 text-xs text-(--w-ink-soft)">{e.note}</p>
-            <ul className="mt-1.5 list-disc space-y-1 pl-4 text-xs text-(--w-ink-soft)">
-              {e.points.slice(0, 2).map((pt) => (
-                <li key={pt}>{pt}</li>
-              ))}
-            </ul>
-            <div className="mt-2 flex flex-wrap gap-1">
-              {e.techStack.slice(0, 5).map((s) => (
-                <Chip key={s}>{s}</Chip>
-              ))}
-            </div>
+            {e.projects.map((p) => (
+              <div key={p.name} className="mt-3">
+                <h4 className="text-xs font-semibold">
+                  {p.url ? (
+                    <a href={p.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline-offset-2 hover:underline">
+                      {p.name}
+                      <ArrowUpRight className="size-3.5" aria-hidden />
+                    </a>
+                  ) : (
+                    p.name
+                  )}
+                </h4>
+                <ul className="mt-1 list-disc space-y-1 pl-4 text-xs text-(--w-ink-soft)">
+                  {p.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
+                <div className="mt-1.5 flex flex-wrap gap-1">
+                  {p.techStack.map((s) => (
+                    <Chip key={s}>{s}</Chip>
+                  ))}
+                </div>
+              </div>
+            ))}
           </li>
         ))}
       </ol>

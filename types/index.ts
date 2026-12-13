@@ -27,14 +27,22 @@ export interface Stat {
   label: string
 }
 
+/** One project under an employer, as the CV lists it. */
+export interface ExperienceProject {
+  name: string
+  url?: string
+  techStack: string[]
+  points: string[]
+}
+
 export interface Experience {
   company: string
   role: string
   period: string
   /** One-line framing of what the company/product was. */
   note: string
-  points: string[]
-  techStack: string[]
+  /** In CV order; every bullet and technology the CV prints. */
+  projects: ExperienceProject[]
 }
 
 /** A box in a case-study architecture flow. */

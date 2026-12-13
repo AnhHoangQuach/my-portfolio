@@ -1,11 +1,11 @@
 {
   "seo": {
-    "siteTitle": "Quach Hoang Anh (Hayes) — Senior Full-Stack & AI Engineer",
-    "siteDescription": "Senior Full-Stack & AI Engineer with five years building scalable backends, distributed systems and AI-powered products — RAG, LLM agents, NestJS, FastAPI, Kafka, PostgreSQL and Kubernetes.",
-    "homeTitle": "Quach Hoang Anh (Hayes) — Senior Full-Stack & AI Engineer"
+    "siteTitle": "Quach Hoang Anh (Hayes) — AI Full-Stack Engineer",
+    "siteDescription": "AI Full-Stack Engineer with five years building scalable backends, distributed systems and AI-powered products — RAG, LLM agents, NestJS, FastAPI, Kafka, PostgreSQL and Kubernetes.",
+    "homeTitle": "Quach Hoang Anh (Hayes) — AI Full-Stack Engineer"
   },
   "hero": {
-    "eyebrow": "Quach Hoang Anh (Hayes) · Senior Full-Stack & AI Engineer",
+    "eyebrow": "Quach Hoang Anh (Hayes) · AI Full-Stack Engineer",
     "headline": "Building software that survives scale."
   },
   "about": {
@@ -122,7 +122,7 @@
     "panels": {
       "home": {
         "greeting": "Xin chào — I'm Hoang Anh, a.k.a. Hayes.",
-        "intro": "A senior full-stack and AI engineer from Viet Nam. Backend systems in NestJS and FastAPI, RAG and agent workflows on top, typed React on the front — and a habit of measuring what happens after launch.",
+        "intro": "An AI full-stack engineer from Viet Nam. Backend systems in NestJS and FastAPI, RAG and agent workflows on top, typed React on the front — and a habit of measuring what happens after launch.",
         "dragonTitle": "About this bridge",
         "dragonBody": "The bridge that inspired this one breathes fire and water on weekend nights. Here it does it on demand.",
         "fire": "Breathe fire",

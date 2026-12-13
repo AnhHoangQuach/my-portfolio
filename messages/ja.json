@@ -1,11 +1,11 @@
 {
   "seo": {
-    "siteTitle": "Quach Hoang Anh (Hayes) — シニアフルスタック & AI エンジニア",
-    "siteDescription": "スケーラブルなバックエンド、分散システム、AI を活用したプロダクトを5年間開発してきたシニアフルスタック & AI エンジニア。RAG、LLM エージェント、NestJS、FastAPI、Kafka、PostgreSQL、Kubernetes。",
-    "homeTitle": "Quach Hoang Anh (Hayes) — シニアフルスタック & AI エンジニア"
+    "siteTitle": "Quach Hoang Anh (Hayes) — AI フルスタックエンジニア",
+    "siteDescription": "スケーラブルなバックエンド、分散システム、AI を活用したプロダクトを5年間開発してきた AI フルスタックエンジニア。RAG、LLM エージェント、NestJS、FastAPI、Kafka、PostgreSQL、Kubernetes。",
+    "homeTitle": "Quach Hoang Anh (Hayes) — AI フルスタックエンジニア"
   },
   "hero": {
-    "eyebrow": "Quach Hoang Anh (Hayes) · シニアフルスタック & AI エンジニア",
+    "eyebrow": "Quach Hoang Anh (Hayes) · AI フルスタックエンジニア",
     "headline": "スケールに耐えるソフトウェアをつくる。"
   },
   "about": {
@@ -122,7 +122,7 @@
     "panels": {
       "home": {
         "greeting": "Xin chào — ホアンアン（Hayes）です。",
-        "intro": "ベトナムのシニアフルスタック & AI エンジニアです。NestJS と FastAPI によるバックエンド、その上に RAG とエージェントのワークフロー、型安全な React によるフロントエンド。そしてリリース後に何が起きるかを計測することを大切にしています。",
+        "intro": "ベトナムの AI フルスタックエンジニアです。NestJS と FastAPI によるバックエンド、その上に RAG とエージェントのワークフロー、型安全な React によるフロントエンド。そしてリリース後に何が起きるかを計測することを大切にしています。",
         "dragonTitle": "この橋について",
         "dragonBody": "このモデルのもとになった橋は、週末の夜に火と水を吹きます。ここではいつでも吹かせられます。",
         "fire": "火を吹かせる",

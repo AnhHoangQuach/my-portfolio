@@ -77,7 +77,7 @@ export const projects: Project[] = [
       { name: 'LLM', sub: 'translate · suggest' },
       { name: 'overlay', sub: 'Tauri · React' },
     ],
-    techStack: ['Tauri 2', 'Rust', 'React', 'TypeScript', 'Python', 'FastAPI', 'Whisper', 'Silero VAD', 'WebSocket'],
+    techStack: ['Tauri 2', 'Rust', 'React', 'TypeScript', 'Python', 'FastAPI', 'Whisper', 'Silero VAD', 'WebSocket', 'LLM APIs'],
     impact: [{ value: '7.2s → 2.8s', label: 'P95 response latency' }],
     githubUrl: 'https://github.com/AnhHoangQuach/lingua-copilot/releases/tag/v0.0.1',
   },
@@ -132,6 +132,31 @@ export const projects: Project[] = [
       { value: '−25%', label: 'manual ticket processing time' },
     ],
     liveUrl: 'https://vemaybay.one',
+  },
+  {
+    slug: 'retail-ticket-system',
+    tag: 'AIRDATA · AIRLINE TICKETING',
+    title: 'Retail Ticket System',
+    meta: 'WordPress · Vue.js · NestJS · AWS',
+    summary:
+      'Reusable WordPress plugins and Vue.js components for flight search, booking and ticket management, distributed and kept in sync across agency websites through AWS S3 and CloudFront.',
+    company: 'Airdata',
+    role: 'Full-Stack Engineer',
+    period: '07/2023 — 03/2025',
+    problem: 'Many agency websites each needing the same flight search, booking and ticketing features, kept up to date.',
+    solution:
+      'Reusable WordPress plugins and Vue.js components backed by Node.js and NestJS services, with plugin distribution and synchronization automated through AWS S3 and CloudFront, and logs in ELK.',
+    nodes: [
+      { name: 'plugins', sub: 'WordPress · Vue.js' },
+      { name: 'distribution', sub: 'S3 · CloudFront' },
+      { name: 'agency sites', sub: 'synced' },
+    ],
+    techStack: ['WordPress', 'Vue.js', 'Node.js', 'NestJS', 'AWS', 'ELK'],
+    impact: [
+      { value: 'Reusable', label: 'plugins and components for search, booking and ticketing' },
+      { value: 'Automated', label: 'distribution and sync across agency websites' },
+    ],
+    liveUrl: 'https://retailer.airdata.vn',
   },
   {
     slug: 'timart-auction-platform',

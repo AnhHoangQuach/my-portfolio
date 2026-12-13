@@ -15,7 +15,7 @@ export const profile: Profile = {
   yearsOfExperience: 5,
   companyCount: 5,
   certificationCount: 3,
-  languageProficiency: 'JLPT N3 · TOEIC 700',
-  education: 'HUST — Software Engineering (2018–2023)',
-  credentials: 'Professional Scrum Master I (PSM I)',
+  languageProficiency: 'JLPT N3 (12/2024) · TOEIC 700 (12/2024)',
+  education: 'HUST — Software Engineering (07/2018 – 10/2023) · GPA 3.0',
+  credentials: 'Professional Scrum Master I (PSM I, 12/2025)',
 }
